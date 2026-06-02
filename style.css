@@ -1,0 +1,93 @@
+body {
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background: linear-gradient(blue, magenta);
+  display: flex;
+  flex-direction: column;
+  text-shadow: 0 0 5px;
+  color: white;
+  
+}
+.header{
+    display: flex;
+    flex-direction: column;
+text-align: center;
+}
+.container{
+    width: 300px;
+    margin: auto;
+}
+img{
+    width: 150px;
+}
+.photo{
+    border-radius: 50%;
+    border: 4px solid pink;
+
+}
+h2 ,h3{
+    background-color: pink;
+    padding: 6px 12px;
+    width: 150px;
+    margin-left: 60px;
+    border-radius: 5px;
+}
+.gif-img{
+    width: 400px;
+    border: 6px solid white;
+    background-image: url("images/birthday-2.jpg");
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    margin: auto;
+    
+}
+#gif-hint:hover{
+    width: 400px;
+    height: 400px;
+    background-image: url(images/happybirthday.webp);
+
+}
+#gif-happy:hover{
+    width: 400px;
+    height: 400px;
+    background-image: url(images/bd-funny.webp);
+
+}
+#gif-hot:hover{
+    width: 400px;
+    height: 400px;
+    background-image: url(images/victory-dance.webp);
+
+}
+#gif-badass:hover{
+    width: 400px;
+    height: 400px;
+    background-image: url(images/bd-to\ the\ fullest.webp);
+
+}#gif-cheers:hover{
+    width: 400px;
+    height: 400px;
+    background-image: url(images/cheers.webp);
+
+}
+#gif-section{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    align-items: center;
+    margin-top: 50px;
+}
+.gif-tittle{
+    margin: 10px;
+}
+footer{
+    font-style: italic;
+    text-align: center;
+
+
+}
+a{
+    color: white;
+}
